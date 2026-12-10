@@ -790,7 +790,17 @@ nav {
 
 /* ── DESTAQUE DUE DILIGENCE → /due-diligence-imobiliaria/ ── */
 .dd-band { background: var(--off); max-width: 1400px; margin: 0 auto; padding: 0 5% 100px; }
-.dd-band .clientes-band-sub { font-size: 14px; color: rgba(243,243,239,0.55); font-weight: 300; line-height: 1.8; margin-top: 14px; max-width: 46em; }
+.dd-band .clientes-band-sub { font-size: 14px; color: rgba(17,17,16,0.72); font-weight: 400; line-height: 1.8; margin-top: 14px; max-width: 46em; }
+/* cores invertidas em relação ao card de clientes: fundo dourado, texto e botão escuros */
+.dd-band .clientes-band-card { background: var(--gold); border-left-color: var(--dark); }
+.dd-band .clientes-band-card:hover { background: #B4977A; }
+.dd-band .clientes-band-card::after { border-color: rgba(17,17,16,0.12); }
+.dd-band .clientes-band-label { color: var(--dark); }
+.dd-band .clientes-band-label::before { background: var(--dark); }
+.dd-band .clientes-band-title { color: var(--dark); }
+.dd-band .clientes-band-title em { color: #FFFFFF; }
+.dd-band .clientes-band-card .btn-primary { background: var(--dark); color: var(--gold-light); }
+.dd-band .clientes-band-card:hover .btn-primary { background: var(--dark-2); color: var(--off); }
 
 /* ── CTA MEIO ── */
 .cta-mid {
