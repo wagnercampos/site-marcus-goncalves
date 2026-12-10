@@ -788,6 +788,10 @@ nav {
   white-space: nowrap;
 }
 
+/* ── DESTAQUE DUE DILIGENCE → /due-diligence-imobiliaria/ ── */
+.dd-band { background: var(--off); max-width: 1400px; margin: 0 auto; padding: 0 5% 100px; }
+.dd-band .clientes-band-sub { font-size: 14px; color: rgba(243,243,239,0.55); font-weight: 300; line-height: 1.8; margin-top: 14px; max-width: 46em; }
+
 /* ── CTA MEIO ── */
 .cta-mid {
   background: var(--off);
@@ -1404,6 +1408,7 @@ footer {
   .nav-toggle { display: flex; }
 
   .clientes-band { padding: 48px 6% 0; }
+  .dd-band { padding: 0 6% 72px; }
   .clientes-band-card { flex-direction: column; align-items: flex-start; gap: 28px; padding: 34px 26px; }
 
   .strip-item { padding: 14px 20px; }
@@ -1440,7 +1445,7 @@ footer {
     "streetAddress": "Rua Des. Adalberto Correia Lima, 2606, Sala 12",
     "addressLocality": "Teresina",
     "addressRegion": "PI",
-    "postalCode": "64050-260",
+    "postalCode": "64049-680",
     "addressCountry": "BR"
   },
   "areaServed": {
@@ -1702,6 +1707,18 @@ footer {
   </div>
 </div>
 
+<!-- ── DESTAQUE DUE DILIGENCE IMOBILIÁRIA ── -->
+<section class="dd-band" aria-label="Due diligence imobiliária">
+  <a href="/due-diligence-imobiliaria/" class="clientes-band-card fade-up" data-umami-event="clique_due_diligence">
+    <div>
+      <div class="clientes-band-label">Due diligence imobiliária</div>
+      <h2 class="clientes-band-title">Vai comprar ou alugar um imóvel? <em>Conheça o imóvel e quem vende antes de pagar.</em></h2>
+      <p class="clientes-band-sub">Matrícula, débitos do imóvel e certidões de quem vende, com parecer escrito. Para empresas e pessoas físicas.</p>
+    </div>
+    <span class="btn-primary">Entenda como funciona <span aria-hidden="true">→</span></span>
+  </a>
+</section>
+
 <!-- ── DIFERENCIAIS ── -->
 <section id="diferenciais" aria-label="Diferenciais do escritório">
   <div class="diferenciais-inner">
@@ -1818,13 +1835,13 @@ footer {
             <div class="contato-info-text">marcusgoncalves.advocacia@gmail.com</div>
           </div>
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Desembargador+Adalberto+Correia+Lima+2606+Planalto+Teresina+PI+64050-260" class="contato-info" target="_blank" rel="noopener" role="listitem" aria-label="Localização">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Desembargador+Adalberto+Correia+Lima+2606+Ininga+Teresina+PI+64049-680" class="contato-info" target="_blank" rel="noopener" role="listitem" aria-label="Localização">
           <div class="contato-info-icon">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
           <div>
             <div class="contato-info-label">Localização</div>
-            <div class="contato-info-text">Rua Des. Adalberto Correia Lima, 2606, Sala 12, Planalto, Teresina/PI</div>
+            <div class="contato-info-text">Rua Des. Adalberto Correia Lima, 2606, Sala 12, Ininga, Teresina/PI</div>
           </div>
         </a>
         <a href="https://www.instagram.com/marcusgoncalves.adv/" class="contato-info" target="_blank" rel="noopener" role="listitem" aria-label="Instagram">
@@ -1862,6 +1879,7 @@ footer {
   <ul class="footer-nav" aria-label="Navegação do rodapé">
     <li><a href="#sobre">O Advogado</a></li>
     <li><a href="#servicos">Assessoria</a></li>
+    <li><a href="/due-diligence-imobiliaria/">Due diligence imobiliária</a></li>
     <li><a href="#artigos">Artigos</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Due diligence imobiliária em Teresina | Marcus Gonçalves Advocacia</title>
+<meta name="description" content="Antes de comprar ou alugar um imóvel, verifique a matrícula, os débitos e quem vende. Due diligence imobiliária em Teresina para empresas e pessoas físicas.">
+<link rel="canonical" href="https://marcusgoncalvesadvocacia.com.br/due-diligence-imobiliaria/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Marcus Gonçalves Advocacia">
+<meta property="og:title" content="Due diligence imobiliária: conheça o imóvel e quem vende antes de pagar">
+<meta property="og:description" content="Antes de comprar ou alugar um imóvel, verifique a matrícula, os débitos e quem vende. Para empresas e pessoas físicas.">
+<meta property="og:url" content="https://marcusgoncalvesadvocacia.com.br/due-diligence-imobiliaria/">
+<meta property="og:image" content="https://marcusgoncalvesadvocacia.com.br/assets/img/dd-compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marcus Gonçalves, advogado, e o título Due diligence imobiliária">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Due diligence imobiliária: conheça o imóvel e quem vende antes de pagar">
+<meta name="twitter:description" content="Antes de comprar ou alugar um imóvel, verifique a matrícula, os débitos e quem vende. Para empresas e pessoas físicas.">
+<meta name="twitter:image" content="https://marcusgoncalvesadvocacia.com.br/assets/img/dd-compartilhar.jpg">
+<link rel="icon" type="image/webp" href="/assets/img/logo-72.webp">
+<link rel="apple-touch-icon" href="/assets/img/logo-180.png">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-v21.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-italic-v21.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-v15.woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/img/dd-marcus-mesa.webp" imagesrcset="/assets/img/dd-marcus-mesa-480.webp 480w, /assets/img/dd-marcus-mesa-720.webp 720w, /assets/img/dd-marcus-mesa.webp 1200w" imagesizes="(max-width: 1024px) 88vw, 460px" fetchpriority="high">
+
+<style>
+/* Fontes hospedadas no próprio site (antes vinham do Google e travavam a primeira pintura) */
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 500; font-display: swap; src: url(/assets/fonts/cormorant-garamond-v21.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300 400; font-display: swap; src: url(/assets/fonts/cormorant-garamond-italic-v21.woff2) format('woff2'); }
+@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 300 600; font-display: swap; src: url(/assets/fonts/outfit-v15.woff2) format('woff2'); }
+/* Fontes reserva calibradas (medidas no navegador) para ocupar o mesmo espaço enquanto as de cima carregam: o texto não pula */
+@font-face { font-family: 'Cormorant Fallback'; font-style: normal; src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Times'); size-adjust: 96%; ascent-override: 96%; descent-override: 30%; line-gap-override: 0%; }
+@font-face { font-family: 'Cormorant Fallback'; font-style: italic; src: local('Times New Roman Italic'), local('TimesNewRomanPS-ItalicMT'), local('Times-Italic'); size-adjust: 86%; ascent-override: 107%; descent-override: 34%; line-gap-override: 0%; }
+@font-face { font-family: 'Outfit Fallback'; font-style: normal; src: local('Arial'), local('ArialMT'), local('Helvetica'); size-adjust: 98%; ascent-override: 102%; descent-override: 26.5%; line-gap-override: 0%; }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+:root {
+  --gold: #A88868;
+  --gold-light: #C1AC99;
+  --gold-pale: #DCD5CC;
+  --dark: #111110;
+  --dark-2: #1C1C1A;
+  --dark-3: #2A2A27;
+  --ink: #2C2C2A;
+  --off: #F3F3EF;
+  --white: #ffffff;
+  --gray: #6D6D72;
+  --nude: #EDE8E3;
+  --line: #E1D9D0;
+  --gold-ink: #8C6E50;   /* dourado para texto pequeno em fundo claro (contraste AA) */
+  --gold-deep: #9A7A5A;  /* dourado para títulos grandes em fundo claro */
+  --font-display: 'Cormorant Garamond', 'Cormorant Fallback', serif;
+  --font-body: 'Outfit', 'Outfit Fallback', sans-serif;
+}
+
+html { scroll-behavior: smooth; font-size: 16px; scroll-padding-top: 80px; }
+body { font-family: var(--font-body); background: var(--off); color: var(--ink); line-height: 1.7; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ── NAV (igual ao site) ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 0 5%; height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(17,17,16,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(168,136,104,0.15);
+  transition: height 0.3s ease;
+}
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo img { height: 36px; width: 36px; border-radius: 50%; object-fit: cover; }
+.nav-logo-text { font-family: var(--font-display); font-size: 16px; font-weight: 400; color: var(--gold-pale); letter-spacing: 0.08em; line-height: 1.2; }
+.nav-logo-text span { display: block; font-size: 9px; font-family: var(--font-body); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
+.nav-links a { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(243,243,239,0.55); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+.nav-links a:hover { color: var(--gold); }
+.nav-cta { font-size: 11px !important; letter-spacing: 0.14em !important; font-weight: 600 !important; color: var(--dark) !important; background: var(--gold); padding: 10px 22px; transition: background 0.2s !important; }
+.nav-cta:hover { background: var(--gold-light) !important; color: var(--dark) !important; }
+.nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: 0; }
+.nav-toggle span { display: block; width: 24px; height: 1.5px; background: var(--gold-pale); transition: all 0.3s; }
+
+/* ── BASE DAS SEÇÕES ── */
+.wrap { max-width: 1240px; margin: 0 auto; }
+.blk { padding: 110px 5%; }
+.section-label {
+  font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold);
+  font-weight: 600; margin-bottom: 16px; display: flex; align-items: center; gap: 12px;
+}
+.section-label::before { content: ''; display: block; width: 28px; height: 1px; background: var(--gold); flex: none; }
+.section-title {
+  font-family: var(--font-display); font-size: clamp(32px, 3.5vw, 48px); font-weight: 400;
+  color: var(--dark); line-height: 1.15;
+}
+.section-title em { font-style: italic; color: var(--gold-deep); }
+.sec-h { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: end; margin-bottom: 48px; }
+.sec-h p { font-size: 15px; color: var(--gray); line-height: 1.9; font-weight: 300; max-width: 34em; }
+#quem .section-label, #como .section-label, #duvidas .section-label { color: var(--gold-ink); }
+#como .sec-h p { color: #55555A; }
+
+/* ── HERO ── */
+.hero { background: var(--dark); padding: 150px 5% 100px; position: relative; overflow: hidden; }
+.hero::before {
+  content: ''; position: absolute; top: -200px; right: -200px; width: 600px; height: 600px;
+  border-radius: 50%; border: 1px solid rgba(168,136,104,0.08); pointer-events: none;
+}
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 72px; align-items: center; position: relative; }
+.hero-label {
+  font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold);
+  font-weight: 600; margin-bottom: 28px; display: flex; align-items: center; gap: 12px;
+}
+.hero-label::before { content: ''; display: block; width: 32px; height: 1px; background: var(--gold); }
+.hero h1 {
+  font-family: var(--font-display); font-size: clamp(38px, 4.6vw, 64px); font-weight: 300;
+  color: var(--off); line-height: 1.12; letter-spacing: -0.01em; margin-bottom: 28px;
+}
+.hero h1 em { font-style: italic; color: var(--gold-light); }
+.hero-sub { font-size: 15px; color: rgba(243,243,239,0.6); line-height: 1.9; max-width: 520px; font-weight: 300; }
+.hero-aside { margin-top: 36px; border-left: 2px solid var(--gold); padding: 4px 0 4px 22px; max-width: 520px; }
+.hero-aside b { display: block; font-family: var(--font-display); font-size: 22px; font-weight: 500; color: var(--off); line-height: 1.3; margin-bottom: 6px; }
+.hero-aside p { font-size: 14px; color: rgba(243,243,239,0.5); line-height: 1.85; font-weight: 300; }
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 40px; }
+
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px; background: var(--gold); color: var(--dark);
+  text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+  padding: 16px 32px; transition: all 0.25s; border: 0; cursor: pointer; font-family: var(--font-body);
+}
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(168,136,104,0.4);
+  color: var(--gold-pale); text-decoration: none; font-size: 11px; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase; padding: 16px 28px; transition: all 0.25s;
+}
+.btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+.portrait { position: relative; justify-self: end; width: 100%; max-width: 460px; margin: 0 22px 22px 0; }
+.portrait-frame { position: relative; aspect-ratio: 4/5; overflow: hidden; z-index: 1; background: var(--dark-2); }
+.portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.portrait::after { content: ''; position: absolute; inset: 22px -22px -22px 22px; border: 1px solid rgba(168,136,104,0.55); z-index: 0; }
+.portrait-badge {
+  position: absolute; left: -24px; bottom: 36px; z-index: 2; background: var(--dark);
+  padding: 14px 20px; border-left: 3px solid var(--gold); box-shadow: 0 14px 40px rgba(0,0,0,0.35);
+}
+.portrait-badge b { display: block; font-family: var(--font-display); font-size: 19px; font-weight: 500; color: var(--off); letter-spacing: 0.02em; line-height: 1.2; }
+.portrait-badge span { display: block; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-top: 4px; }
+
+.whatif {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(168,136,104,0.15);
+  margin-top: 88px; position: relative;
+}
+.whatif-card { background: var(--dark-2); padding: 36px 30px 30px; display: flex; flex-direction: column; gap: 12px; position: relative; }
+.whatif-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+}
+.whatif-card:hover::before { transform: scaleX(1); }
+.whatif-card small { font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.whatif-card h3 { font-family: var(--font-display); font-size: 27px; font-weight: 400; color: var(--off); line-height: 1.2; }
+.whatif-card p { font-size: 13.5px; color: rgba(243,243,239,0.5); line-height: 1.8; font-weight: 300; }
+.whatif-card .ans {
+  margin-top: auto; padding-top: 16px; border-top: 1px solid rgba(168,136,104,0.18);
+  font-size: 12.5px; color: rgba(243,243,239,0.7); font-weight: 400; line-height: 1.6;
+}
+.whatif-card .ans span { color: var(--gold-light); font-weight: 500; }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.card { background: var(--white); padding: 32px 28px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0; position: relative; }
+.card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+}
+.card:hover::before { transform: scaleX(1); }
+.card .sit { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-ink); font-weight: 600; }
+.card h3 { font-family: var(--font-display); font-size: 25px; font-weight: 500; color: var(--dark); line-height: 1.2; }
+.card p { font-size: 14px; color: var(--gray); line-height: 1.8; font-weight: 300; }
+.card .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--nude); }
+.pill { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; padding: 5px 10px; background: var(--nude); color: var(--ink); }
+.pill.g { background: transparent; border: 1px solid var(--gold-light); color: #8C6E50; }
+.card a.more {
+  font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: #8C6E50;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin-top: 4px;
+}
+.card a.more:hover { color: var(--dark); }
+.cards-note { margin-top: 20px; font-size: 13px; color: var(--gray); font-weight: 300; }
+
+/* ── COMO FUNCIONA ── */
+#como { background: var(--nude); }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--gold-pale); border: 1px solid var(--gold-pale); counter-reset: s; }
+.steps li { counter-increment: s; background: var(--off); padding: 34px 28px; display: flex; flex-direction: column; gap: 10px; }
+.steps li::before { content: "0" counter(s); font-variant-numeric: lining-nums; font-family: var(--font-display); font-size: 46px; font-weight: 300; color: var(--gold-deep); line-height: 1; margin-bottom: 8px; }
+.steps h3 { font-family: var(--font-display); font-size: 23px; font-weight: 500; color: var(--dark); line-height: 1.2; }
+.steps p { font-size: 14px; color: var(--gray); line-height: 1.8; font-weight: 300; }
+
+/* ── DÚVIDAS ── */
+#duvidas { background: var(--white); }
+.faq { max-width: 900px; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 24px 0; display: flex; justify-content: space-between; align-items: center; gap: 24px;
+  font-family: var(--font-display); font-size: 23px; font-weight: 500; color: var(--dark); line-height: 1.3;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: ''; flex: none; width: 14px; height: 14px;
+  background: linear-gradient(var(--gold), var(--gold)) center/14px 1px no-repeat, linear-gradient(var(--gold), var(--gold)) center/1px 14px no-repeat;
+  transition: transform 0.25s;
+}
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:hover { color: #8C6E50; }
+.faq details p { padding: 0 48px 26px 0; font-size: 15px; color: var(--gray); line-height: 1.9; font-weight: 300; max-width: 70ch; }
+
+/* ── CONTATO ── */
+#contato { background: var(--dark); position: relative; overflow: hidden; }
+#contato::before {
+  content: ''; position: absolute; top: -220px; left: -160px; width: 560px; height: 560px;
+  border-radius: 50%; border: 1px solid rgba(168,136,104,0.07); pointer-events: none;
+}
+.contato-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 72px; align-items: center; position: relative; }
+.contato-main { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 44px; align-items: center; }
+.contato-photo { position: relative; margin: 0 14px 14px 0; }
+.contato-photo img { position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
+.contato-photo::after { content: ''; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid rgba(168,136,104,0.5); }
+#contato .section-title { color: var(--off); }
+#contato .section-title em { color: var(--gold-light); }
+.contato-text { font-size: 15px; color: rgba(243,243,239,0.55); line-height: 1.9; font-weight: 300; margin-top: 18px; max-width: 34em; }
+.contato-sig { font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-top: 22px; }
+.contato-box { background: var(--dark-2); border: 1px solid rgba(168,136,104,0.15); padding: 36px 32px; display: grid; gap: 12px; }
+.btn-whatsapp {
+  display: flex; align-items: center; justify-content: center; gap: 12px; background: #25D366; color: #fff;
+  text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 18px 24px; transition: all 0.25s; margin-bottom: 8px; text-align: center;
+}
+.btn-whatsapp:hover { background: #1fba58; transform: translateY(-1px); }
+.btn-whatsapp svg { width: 18px; height: 18px; fill: #fff; flex: none; }
+.c-line {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; min-width: 0;
+  padding: 14px 0; border-top: 1px solid rgba(168,136,104,0.12);
+}
+.c-line span { font-size: 14px; color: rgba(243,243,239,0.82); font-weight: 300; overflow-wrap: break-word; min-width: 0; line-height: 1.5; }
+.c-line small { display: block; font-size: 9.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 2px; }
+.copy {
+  font-family: var(--font-body); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600;
+  background: transparent; color: var(--gold-light); border: 1px solid rgba(168,136,104,0.4); padding: 7px 12px; cursor: pointer;
+  white-space: nowrap; transition: all 0.2s; flex: none;
+}
+.copy:hover { border-color: var(--gold); color: var(--gold); }
+.copy.ok { background: var(--gold); border-color: var(--gold); color: var(--dark); }
+
+/* ── FOOTER (igual ao site) ── */
+footer {
+  background: #0C0C0B; padding: 40px 5%; display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 16px; border-top: 1px solid rgba(168,136,104,0.1);
+}
+.footer-brand { font-family: var(--font-display); font-size: 15px; font-weight: 400; color: var(--gold); letter-spacing: 0.1em; }
+.footer-nav { display: flex; gap: 28px; list-style: none; flex-wrap: wrap; }
+.footer-nav a { font-size: 11px; color: rgba(243,243,239,0.55); text-decoration: none; letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.2s; }
+.footer-nav a:hover { color: var(--gold); }
+.footer-legal { font-size: 10px; color: rgba(243,243,239,0.55); line-height: 1.7; text-align: right; max-width: 500px; }
+
+/* ── WHATSAPP FLOAT ── */
+.whatsapp-float {
+  position: fixed; bottom: 32px; right: 32px; width: 56px; height: 56px; background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  z-index: 99; transition: all 0.25s; text-decoration: none;
+}
+.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.5); }
+.whatsapp-float svg { width: 26px; height: 26px; fill: #fff; }
+
+/* ── ANIMAÇÕES ── */
+.fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-up { opacity: 1; transform: none; transition: none; }
+}
+
+/* ── RESPONSIVO ── */
+@media (max-width: 1024px) {
+  .hero { padding: 130px 6% 80px; }
+  .hero-grid, .contato-grid { grid-template-columns: 1fr; gap: 56px; }
+  .portrait { justify-self: start; max-width: 420px; }
+  .whatif { margin-top: 72px; }
+  .sec-h { grid-template-columns: 1fr; gap: 18px; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .blk { padding: 90px 6%; }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--dark); padding: 20px 5%; gap: 16px; border-bottom: 1px solid rgba(168,136,104,0.15); }
+  .nav-toggle { display: flex; }
+
+  .whatif { grid-template-columns: 1fr; }
+  .cards, .steps { grid-template-columns: 1fr; }
+
+  .faq details p { padding-right: 0; }
+  .contato-main { grid-template-columns: 1fr; gap: 36px; }
+  .contato-photo { max-width: 200px; }
+  .contato-box { padding: 28px 22px; }
+  .c-line span { font-size: 13.5px; }
+
+  footer { flex-direction: column; text-align: center; }
+  .footer-nav { justify-content: center; gap: 12px 24px; }
+  .footer-legal { text-align: center; max-width: 100%; }
+  .whatsapp-float { bottom: 20px; right: 20px; }
+}
+@media (max-width: 480px) {
+  .blk { padding: 72px 6%; }
+  .hero { padding: 116px 6% 64px; }
+  .portrait { margin-right: 16px; margin-bottom: 16px; }
+  .portrait::after { inset: 16px -16px -16px 16px; }
+  .portrait-badge { left: 12px; bottom: 20px; }
+  .whatif-card { padding: 30px 24px 26px; }
+  .card { padding: 28px 22px 24px; }
+}
+
+/* ── PARA QUEM (due diligence) ── */
+#quem { background: var(--off); }
+.cards.two { grid-template-columns: 1fr 1fr; }
+.card .sit { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-ink); font-weight: 600; }
+.card h3 { font-family: var(--font-display); font-size: 28px; font-weight: 500; color: var(--dark); line-height: 1.2; }
+.card ul { list-style: none; margin: 8px 0 4px; border-top: 1px solid var(--nude); }
+.card li { font-size: 15px; color: var(--ink); font-weight: 300; padding: 12px 0 12px 26px; border-bottom: 1px solid var(--nude); position: relative; line-height: 1.6; }
+.card li::before { content: ''; position: absolute; left: 0; top: 23px; width: 14px; height: 1px; background: var(--gold); }
+.card p.inc { font-size: 14px; color: var(--gray); line-height: 1.8; font-weight: 300; margin-top: 8px; }
+.card a.more {
+  font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: var(--gold-ink);
+  text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 14px;
+}
+.card a.more:hover { color: var(--dark); }
+.card { padding: 40px 36px 34px; }
+@media (max-width: 768px) { .cards.two { grid-template-columns: 1fr; } .card { padding: 30px 24px 26px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://marcusgoncalvesadvocacia.com.br/due-diligence-imobiliaria/",
+      "url": "https://marcusgoncalvesadvocacia.com.br/due-diligence-imobiliaria/",
+      "name": "Due diligence imobiliária",
+      "description": "Antes de comprar ou alugar um imóvel, verifique a matrícula, os débitos e quem vende. Due diligence imobiliária em Teresina para empresas e pessoas físicas.",
+      "inLanguage": "pt-BR",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://marcusgoncalvesadvocacia.com.br/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Due diligence imobiliária",
+            "item": "https://marcusgoncalvesadvocacia.com.br/due-diligence-imobiliaria/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Due diligence imobiliária",
+      "serviceType": "Due diligence imobiliária",
+      "description": "Verificação da matrícula, dos débitos do imóvel e da situação de quem vende antes da compra ou locação, com parecer escrito.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Teresina"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Empresas e pessoas físicas"
+      },
+      "provider": {
+        "@type": "LegalService",
+        "name": "Marcus Gonçalves Advocacia e Consultoria",
+        "url": "https://marcusgoncalvesadvocacia.com.br",
+        "telephone": "+55-86-99921-9061",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Des. Adalberto Correia Lima, 2606, Sala 12",
+          "addressLocality": "Teresina",
+          "addressRegion": "PI",
+          "postalCode": "64049-680",
+          "addressCountry": "BR"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "A matrícula está limpa. Preciso mesmo da diligência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A lei protege quem confia na matrícula (art. 54 da Lei 13.097/2015), mas débitos de IPTU e de condomínio acompanham o imóvel, a dívida ativa de quem vende faz presumir fraude e uma indisponibilidade contra ele impede o registro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando devo pedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antes de assinar a proposta ou pagar o sinal. Se o compromisso já foi assinado, a diligência ainda orienta a escritura e as medidas para reduzir os riscos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O parecer diz se devo comprar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Ele mostra os riscos, a gravidade de cada um e as medidas possíveis. A decisão de seguir, renegociar ou desistir é sua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do imóvel, das pessoas envolvidas e dos cartórios. Muitas certidões saem em meio eletrônico; acervos antigos ainda exigem busca no balcão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sou cliente da assessoria mensal. Está incluído?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em regra, não. A due diligence tem escopo próprio e é contratada à parte, salvo previsão no seu contrato."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="/" class="nav-logo" title="Voltar para a página inicial">
+    <img src="/assets/img/logo-72.webp" alt="" width="36" height="36">
+    <div class="nav-logo-text">
+      Marcus Gonçalves
+      <span>Advocacia e Consultoria</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/#sobre">O Advogado</a></li>
+    <li><a href="/#servicos">Assessoria</a></li>
+    <li><a href="/#diferenciais">Diferenciais</a></li>
+    <li><a href="/#artigos">Artigos</a></li>
+    <li><a href="#contato" class="nav-cta">Fale Conosco</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+
+<!-- ── HERO ── -->
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-label">Due diligence imobiliária · Empresas e pessoas físicas</div>
+        <h1>Antes de pagar pelo imóvel, <em>conheça o imóvel e quem vende.</em></h1>
+        <p class="hero-sub">Verificamos a matrícula, os débitos do imóvel e a situação de quem vende, e entregamos um parecer claro para você decidir antes de assinar.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus.%20Vou%20comprar%20um%20im%C3%B3vel%20e%20quero%20conversar%20sobre%20a%20due%20diligence." class="btn-primary" target="_blank" rel="noopener" data-umami-event="dd_whatsapp" data-umami-event-local="topo">Agendar pelo WhatsApp</a>
+          <a href="#como" class="btn-secondary">Como funciona</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-frame">
+          <img src="/assets/img/dd-marcus-mesa.webp" srcset="/assets/img/dd-marcus-mesa-480.webp 480w, /assets/img/dd-marcus-mesa-720.webp 720w, /assets/img/dd-marcus-mesa.webp 1200w" sizes="(max-width: 1024px) 88vw, 460px" width="1200" height="1500" alt="Marcus Gonçalves, advogado, à mesa do escritório" fetchpriority="high">
+        </div>
+        <figcaption class="portrait-badge"><b>Marcus Gonçalves</b><span>Advogado · OAB/PI 6.953</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="whatif">
+      <h2 class="sr-only">Três riscos de comprar sem verificar</h2>
+      <div class="whatif-card fade-up">
+        <small>E se, depois de pagar,</small>
+        <h3>Aparecer uma penhora?</h3>
+        <p>Se quem vendeu já respondia a uma ação capaz de levá-lo à insolvência, a venda pode não valer contra o credor dele (art. 792 do CPC).</p>
+        <p class="ans">Resposta: <span>certidões de quem vende</span></p>
+      </div>
+      <div class="whatif-card fade-up">
+        <small>E se, depois de pagar,</small>
+        <h3>Chegar a conta do IPTU e do condomínio?</h3>
+        <p>Esses débitos acompanham o imóvel e podem ser cobrados do novo dono (art. 130 do CTN e art. 1.345 do Código Civil).</p>
+        <p class="ans">Resposta: <span>certidões do imóvel</span></p>
+      </div>
+      <div class="whatif-card fade-up">
+        <small>E se, depois de pagar,</small>
+        <h3>O cartório não registrar a compra?</h3>
+        <p>Indisponibilidade contra o vendedor, falta de assinatura do cônjuge ou falha na cadeia de proprietários travam a escritura ou o registro.</p>
+        <p class="ans">Resposta: <span>leitura da matrícula e consulta à CNIB</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PARA QUEM ── -->
+<section class="blk" id="quem" aria-label="Para quem">
+  <div class="wrap">
+    <div class="sec-h fade-up">
+      <div>
+        <div class="section-label">Para quem</div>
+        <h2 class="section-title">Para empresas <em>e para pessoas físicas.</em></h2>
+      </div>
+      <p>O roteiro muda conforme o imóvel e quem vende. O objetivo é o mesmo: você saber o que está comprando antes de pagar.</p>
+    </div>
+    <div class="cards two">
+      <article class="card fade-up">
+        <span class="sit">Empresas</span>
+        <h3>O imóvel da operação ou do investimento</h3>
+        <ul>
+          <li>Compra de sede, loja, galpão ou terreno</li>
+          <li>Compra de imóvel de outra empresa</li>
+          <li>Locação de ponto comercial</li>
+          <li>Compra de imóvel já alugado, para renda</li>
+        </ul>
+        <p class="inc">Inclui os poderes de quem assina e as certidões da empresa e dos sócios que vendem.</p>
+        <a class="more" href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus.%20Quero%20conversar%20sobre%20a%20due%20diligence%20de%20um%20im%C3%B3vel%20para%20a%20minha%20empresa." target="_blank" rel="noopener" data-umami-event="dd_whatsapp" data-umami-event-local="empresas">Falar sobre o imóvel da empresa →</a>
+      </article>
+      <article class="card fade-up">
+        <span class="sit">Pessoas físicas</span>
+        <h3>O imóvel da família</h3>
+        <ul>
+          <li>Casa ou apartamento pronto</li>
+          <li>Imóvel na planta</li>
+          <li>Lote, sítio ou fazenda</li>
+          <li>Imóvel no litoral ou à beira de rio</li>
+        </ul>
+        <p class="inc">Inclui o estado civil de quem vende e quem precisa assinar a venda.</p>
+        <a class="more" href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus.%20Quero%20conversar%20sobre%20a%20due%20diligence%20de%20um%20im%C3%B3vel." target="_blank" rel="noopener" data-umami-event="dd_whatsapp" data-umami-event-local="pessoas_fisicas">Falar sobre o meu imóvel →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── COMO FUNCIONA ── -->
+<section class="blk" id="como" aria-label="Como funciona">
+  <div class="wrap">
+    <div class="sec-h fade-up">
+      <div>
+        <div class="section-label">Como funciona</div>
+        <h2 class="section-title">Do primeiro contato <em>ao registro em seu nome.</em></h2>
+      </div>
+      <p>Quatro etapas. Você acompanha cada achado e decide com o parecer em mãos.</p>
+    </div>
+    <ol class="steps">
+      <li class="fade-up"><h3>Conversa</h3><p>Entendemos o negócio, o imóvel e quem está do outro lado, e definimos o escopo da diligência.</p></li>
+      <li class="fade-up"><h3>Pesquisa e certidões</h3><p>Matrícula, débitos do imóvel e certidões de quem vende, inclusive a consulta de indisponibilidade na CNIB.</p></li>
+      <li class="fade-up"><h3>Parecer</h3><p>Os riscos encontrados, a gravidade de cada um e as medidas para reduzi-los, em linguagem clara. A decisão é sua.</p></li>
+      <li class="fade-up"><h3>Fechamento</h3><p>As medidas viram cláusulas no contrato, e o acompanhamento vai até o registro do imóvel em seu nome.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ── DÚVIDAS ── -->
+<section class="blk" id="duvidas" aria-label="Dúvidas frequentes">
+  <div class="wrap">
+    <div class="sec-h fade-up">
+      <div>
+        <div class="section-label">Dúvidas frequentes</div>
+        <h2 class="section-title">Antes de pedir <em>a diligência.</em></h2>
+      </div>
+      <p>Respostas gerais. Cada caso depende do imóvel, de quem vende e do negócio.</p>
+    </div>
+    <div class="faq fade-up">
+      <details><summary>A matrícula está limpa. Preciso mesmo da diligência?</summary><p>Sim. A lei protege quem confia na matrícula (art. 54 da Lei 13.097/2015), mas débitos de IPTU e de condomínio acompanham o imóvel, a dívida ativa de quem vende faz presumir fraude e uma indisponibilidade contra ele impede o registro.</p></details>
+      <details><summary>Quando devo pedir?</summary><p>Antes de assinar a proposta ou pagar o sinal. Se o compromisso já foi assinado, a diligência ainda orienta a escritura e as medidas para reduzir os riscos.</p></details>
+      <details><summary>O parecer diz se devo comprar?</summary><p>Não. Ele mostra os riscos, a gravidade de cada um e as medidas possíveis. A decisão de seguir, renegociar ou desistir é sua.</p></details>
+      <details><summary>Quanto tempo leva?</summary><p>Depende do imóvel, das pessoas envolvidas e dos cartórios. Muitas certidões saem em meio eletrônico; acervos antigos ainda exigem busca no balcão.</p></details>
+      <details><summary>Sou cliente da assessoria mensal. Está incluído?</summary><p>Em regra, não. A due diligence tem escopo próprio e é contratada à parte, salvo previsão no seu contrato.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTATO ── -->
+<section class="blk" id="contato" aria-label="Contato">
+  <div class="wrap contato-grid">
+    <div class="contato-main fade-up">
+      <div class="contato-photo">
+        <img src="/assets/img/dd-marcus-persiana.webp" width="600" height="750" alt="Marcus Gonçalves, advogado, em retrato no escritório" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="section-label">Converse antes de assinar</div>
+        <h2 class="section-title">Vai comprar ou alugar um imóvel? <em>Converse antes de assinar.</em></h2>
+        <p class="contato-text">Na conversa, entendemos o negócio, o imóvel e quem está do outro lado, e definimos o escopo da diligência.</p>
+        <p class="contato-sig">Marcus Gonçalves · OAB/PI 6.953</p>
+      </div>
+    </div>
+    <div class="contato-box fade-up">
+      <a class="btn-whatsapp" href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus.%20Vou%20comprar%20um%20im%C3%B3vel%20e%20quero%20conversar%20sobre%20a%20due%20diligence." target="_blank" rel="noopener" data-umami-event="dd_whatsapp" data-umami-event-local="contato">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <div class="c-line"><span><small>WhatsApp</small>(86) 99921-9061</span><button class="copy" type="button" data-c="(86) 99921-9061" data-umami-event="copiar_contato" data-umami-event-tipo="whatsapp">Copiar</button></div>
+      <div class="c-line"><span><small>E-mail</small>marcusgoncalves.advocacia<wbr>@gmail.com</span><button class="copy" type="button" data-c="marcusgoncalves.advocacia@gmail.com" data-umami-event="copiar_contato" data-umami-event-tipo="email">Copiar</button></div>
+      <div class="c-line"><span><small>Escritório</small>Rua Des. Adalberto Correia Lima, 2606, Sala 12, Ininga, Teresina/PI</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-brand">Marcus Gonçalves · Advocacia e Consultoria</div>
+  <ul class="footer-nav" aria-label="Navegação do rodapé">
+    <li><a href="/#sobre">O Advogado</a></li>
+    <li><a href="/#servicos">Assessoria</a></li>
+    <li><a href="/due-diligence-imobiliaria/">Due diligence imobiliária</a></li>
+    <li><a href="/#artigos">Artigos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <div class="footer-legal">
+    © 2026 Marcus Gonçalves Sociedade Individual de Advocacia. CNPJ 60.678.213/0001-07. OAB/PI 6.953.<br>
+    Conteúdo informativo, nos termos do Provimento nº 205/2021 do CFOAB. Não constitui assessoria jurídica.
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus.%20Vou%20comprar%20um%20im%C3%B3vel%20e%20quero%20conversar%20sobre%20a%20due%20diligence." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar com Dr. Marcus no WhatsApp" data-umami-event="dd_whatsapp" data-umami-event-local="flutuante">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+// ── NAV MOBILE ──
+const toggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+toggle.addEventListener('click', () => {
+  const aberto = navLinks.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', aberto);
+});
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+});
+
+// ── NAV SCROLL ──
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.height = window.scrollY > 80 ? '60px' : '72px';
+}, { passive: true });
+
+// ── ANIMAÇÕES ──
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// ── UMAMI: pergunta aberta no FAQ ──
+function waitUmami(cb, tentativas) {
+  tentativas = tentativas || 0;
+  if (window.umami && typeof window.umami.track === 'function') cb();
+  else if (tentativas < 50) setTimeout(() => waitUmami(cb, tentativas + 1), 300);
+}
+document.querySelectorAll('.faq details').forEach(d => {
+  d.addEventListener('toggle', () => { if (d.open) waitUmami(() => window.umami.track('faq_aberta', { pagina: 'due_diligence', pergunta: d.querySelector('summary').textContent.trim() })); });
+});
+
+// ── COPIAR CONTATO ──
+document.addEventListener('click', e => {
+  const b = e.target.closest('.copy'); if (!b) return;
+  const t = b.dataset.c;
+  const ok = () => { b.textContent = 'Copiado'; b.classList.add('ok'); setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 2200); };
+  const sel = () => { const s = b.previousElementSibling, r = document.createRange(); r.selectNodeContents(s); const g = getSelection(); g.removeAllRanges(); g.addRange(r); };
+  try { navigator.clipboard.writeText(t).then(ok).catch(sel); } catch (_) { sel(); }
+});
+
+// ── UMAMI: carrega só depois da página aberta ──
+window.addEventListener('load', () => requestAnimationFrame(() => setTimeout(() => {
+  const u = document.createElement('script');
+  u.src = 'https://analytics.agenciamoa.com.br/script.js';
+  u.setAttribute('data-website-id', '37c20a71-f719-4f9b-90f9-f53be06717fc');
+  u.onload = () => { const e = document.createElement('script'); e.src = '/js/analytics-events.js'; document.body.appendChild(e); };
+  document.head.appendChild(u);
+}, 300)));
+</script>
+
+</body>
+</html>
