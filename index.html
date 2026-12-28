@@ -21,8 +21,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#111110">
 <link rel="canonical" href="https://marcusgoncalvesadvocacia.com.br">
-<link rel="icon" type="image/webp" href="/assets/img/logo-72.webp">
-<link rel="apple-touch-icon" href="/assets/img/logo-180.png">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon-mg.svg">
+<link rel="apple-touch-icon" href="/assets/img/icone-mg-180.png">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-v21.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-italic-v21.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-v15.woff2" crossorigin>
@@ -712,95 +712,42 @@ nav {
   font-weight: 300;
 }
 
-/* ── DESTAQUE CLIENTES → /clientes/ ── */
-.clientes-band {
-  background: var(--white);
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 72px 5% 0;
-}
-
-.clientes-band-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  background: var(--dark);
-  border-left: 3px solid var(--gold);
-  padding: 44px 52px;
-  text-decoration: none;
+/* ── MOSAICO DE SERVIÇOS ── */
+#atuacao { background: var(--white); max-width: 1400px; margin: 0 auto; padding: 96px 5% 0; }
+.atuacao-header { margin-bottom: 44px; }
+.atuacao-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+.atuacao-card {
+  grid-column: span 4;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 34px 32px;
+  background: var(--nude);
+  color: var(--dark);
+  text-decoration: none;
   overflow: hidden;
   transition: background 0.3s;
 }
-
-.clientes-band-card::after {
-  content: '';
-  position: absolute;
-  top: -140px; right: -80px;
-  width: 360px; height: 360px;
-  border-radius: 50%;
-  border: 1px solid rgba(168,136,104,0.14);
-  pointer-events: none;
-}
-
-.clientes-band-card:hover { background: var(--dark-2); }
-.clientes-band-card:hover .btn-primary { background: var(--gold-light); }
-
-.clientes-band-label {
-  font-size: 10px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--gold);
-  font-weight: 600;
-  margin-bottom: 14px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.clientes-band-label::before {
-  content: '';
-  display: block;
-  width: 28px;
-  height: 1px;
-  background: var(--gold);
-}
-
-.clientes-band-title {
-  font-family: var(--font-display);
-  font-size: clamp(28px, 3vw, 40px);
-  font-weight: 400;
-  color: var(--off);
-  line-height: 1.2;
-}
-
-.clientes-band-title em {
-  display: block;
-  font-style: italic;
-  color: var(--gold-light);
-}
-
-.clientes-band-card .btn-primary {
-  flex: none;
-  position: relative;
-  z-index: 1;
-  white-space: nowrap;
-}
-
-/* ── DESTAQUE DUE DILIGENCE → /due-diligence-imobiliaria/ ── */
-.dd-band { background: var(--off); max-width: 1400px; margin: 0 auto; padding: 0 5% 100px; }
-.dd-band .clientes-band-sub { font-size: 14px; color: rgba(17,17,16,0.72); font-weight: 400; line-height: 1.8; margin-top: 14px; max-width: 46em; }
-/* cores invertidas em relação ao card de clientes: fundo dourado, texto e botão escuros */
-.dd-band .clientes-band-card { background: var(--gold); border-left-color: var(--dark); }
-.dd-band .clientes-band-card:hover { background: #B4977A; }
-.dd-band .clientes-band-card::after { border-color: rgba(17,17,16,0.12); }
-.dd-band .clientes-band-label { color: var(--dark); }
-.dd-band .clientes-band-label::before { background: var(--dark); }
-.dd-band .clientes-band-title { color: var(--dark); }
-.dd-band .clientes-band-title em { color: #FFFFFF; }
-.dd-band .clientes-band-card .btn-primary { background: var(--dark); color: var(--gold-light); }
-.dd-band .clientes-band-card:hover .btn-primary { background: var(--dark-2); color: var(--off); }
+.atuacao-card:hover { background: var(--gold-pale); }
+.atuacao-card:focus-visible { outline: 2px solid var(--dark); outline-offset: 3px; }
+.atuacao-card h3 { font-family: var(--font-display); font-size: 28px; font-weight: 500; line-height: 1.15; margin-bottom: 12px; }
+.atuacao-card p { font-size: 15px; line-height: 1.7; color: rgba(17,17,16,0.74); max-width: 34em; }
+.atuacao-mais { margin-top: auto; padding-top: 26px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+.atuacao-mais span { display: inline-block; margin-left: 6px; transition: transform 0.3s; }
+.atuacao-card:hover .atuacao-mais span { transform: translateX(5px); }
+.atuacao-card.principal, .atuacao-card.imovel { min-height: 430px; padding: 42px 40px; }
+.atuacao-card.principal h3, .atuacao-card.imovel h3 { font-size: clamp(32px, 3vw, 42px); font-weight: 400; }
+.atuacao-card.principal { grid-column: span 7; background: var(--dark); color: var(--off); justify-content: flex-end; }
+.atuacao-card.principal img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.atuacao-card.principal:hover img { transform: scale(1.03); }
+.atuacao-card.principal::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(17,17,16,0.96) 0%, rgba(17,17,16,0.82) 42%, rgba(17,17,16,0.15) 100%); }
+.atuacao-card.principal > :not(img) { position: relative; z-index: 1; }
+.atuacao-card.principal p { color: rgba(243,243,239,0.82); }
+.atuacao-card.principal .atuacao-mais { margin-top: 0; color: var(--gold-light); }
+.atuacao-card.imovel { grid-column: span 5; background: var(--gold); }
+.atuacao-card.imovel:hover { background: #B4977A; }
+.atuacao-card.imovel p { color: var(--dark); }
 
 /* ── CTA MEIO ── */
 .cta-mid {
@@ -1417,9 +1364,11 @@ footer {
   .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: var(--dark); padding: 20px 5%; gap: 16px; border-bottom: 1px solid rgba(168,136,104,0.15); }
   .nav-toggle { display: flex; }
 
-  .clientes-band { padding: 48px 6% 0; }
-  .dd-band { padding: 0 6% 72px; }
-  .clientes-band-card { flex-direction: column; align-items: flex-start; gap: 28px; padding: 34px 26px; }
+  #atuacao { padding: 64px 6% 0; }
+  .atuacao-header { margin-bottom: 30px; }
+  .atuacao-grid { gap: 12px; }
+  .atuacao-card, .atuacao-card.principal, .atuacao-card.imovel { grid-column: 1 / -1; min-height: 0; padding: 30px 26px; }
+  .atuacao-card.principal { min-height: 400px; }
 
   .strip-item { padding: 14px 20px; }
   .strip-num { font-size: 28px; }
@@ -1481,7 +1430,7 @@ footer {
 <!-- ── NAV ── -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">
-    <img src="/assets/img/logo-72.webp" alt="" width="36" height="36">
+    <img src="/assets/img/icone-mg.svg" alt="" width="36" height="36">
     <div class="nav-logo-text">
       Marcus Gonçalves
       <span>Advocacia e Consultoria</span>
@@ -1551,15 +1500,40 @@ footer {
   </div>
 </div>
 
-<!-- ── DESTAQUE PARA CLIENTES ── -->
-<section class="clientes-band" aria-label="Área para clientes do escritório">
-  <a href="/clientes/" class="clientes-band-card fade-up" data-umami-event="clique_area_clientes">
-    <div>
-      <div class="clientes-band-label">Para clientes do escritório</div>
-      <h2 class="clientes-band-title">É cliente do escritório? <em>Veja o que temos disponível especialmente para você.</em></h2>
-    </div>
-    <span class="btn-primary">Ver agora <span aria-hidden="true">→</span></span>
-  </a>
+<!-- ── MOSAICO DE SERVIÇOS ── -->
+<section id="atuacao" aria-label="Serviços do escritório">
+  <div class="atuacao-header fade-up">
+    <div class="section-label">Serviços</div>
+    <h2 class="section-title">Como o escritório<br><em>pode ajudar você.</em></h2>
+  </div>
+  <div class="atuacao-grid">
+    <a href="#servicos" class="atuacao-card principal fade-up" data-umami-event="clique_servico_assessoria">
+      <img src="/assets/img/esc26-mesa-reuniao-700.webp" srcset="/assets/img/esc26-mesa-reuniao-700.webp 700w, /assets/img/esc26-mesa-reuniao-1365.webp 1365w" sizes="(max-width: 768px) 88vw, 55vw" alt="" loading="lazy" decoding="async">
+      <h3>Assessoria jurídica mensal</h3>
+      <p>Para empresas, condomínios e sindicatos patronais. Pareceres, contratos, reuniões e processos em um único contrato.</p>
+      <div class="atuacao-mais">Ver o que está incluso <span aria-hidden="true">→</span></div>
+    </a>
+    <a href="/due-diligence-imobiliaria/" class="atuacao-card imovel fade-up" data-umami-event="clique_due_diligence">
+      <h3>Due diligence imobiliária</h3>
+      <p>Vai comprar ou alugar um imóvel? Conheça o imóvel e quem vende antes de pagar. Matrícula, débitos e certidões, com parecer escrito, para empresas e pessoas físicas.</p>
+      <div class="atuacao-mais">Entenda como funciona <span aria-hidden="true">→</span></div>
+    </a>
+    <a href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus%21%20Gostaria%20de%20conversar%20sobre%20Direito%20Trabalhista." class="atuacao-card fade-up" target="_blank" rel="noopener" data-umami-event="clique_servico_trabalhista">
+      <h3>Direito Trabalhista</h3>
+      <p>Processos, negociação coletiva e treinamento de RH.</p>
+      <div class="atuacao-mais">Falar com Dr. Marcus <span aria-hidden="true">→</span></div>
+    </a>
+    <a href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus%21%20Gostaria%20de%20conversar%20sobre%20Direito%20Empresarial." class="atuacao-card fade-up" target="_blank" rel="noopener" data-umami-event="clique_servico_empresarial">
+      <h3>Direito Empresarial</h3>
+      <p>Contratos, entrada de sócios e análise preventiva de risco.</p>
+      <div class="atuacao-mais">Falar com Dr. Marcus <span aria-hidden="true">→</span></div>
+    </a>
+    <a href="https://wa.me/5586999219061?text=Ol%C3%A1%2C%20Dr.%20Marcus%21%20Gostaria%20de%20conversar%20sobre%20Direito%20Previdenci%C3%A1rio." class="atuacao-card fade-up" target="_blank" rel="noopener" data-umami-event="clique_servico_previdenciario">
+      <h3>Direito Previdenciário</h3>
+      <p>Orientação e acompanhamento em questões previdenciárias.</p>
+      <div class="atuacao-mais">Falar com Dr. Marcus <span aria-hidden="true">→</span></div>
+    </a>
+  </div>
 </section>
 
 <!-- ── SOBRE ── -->
@@ -1716,18 +1690,6 @@ footer {
     </a>
   </div>
 </div>
-
-<!-- ── DESTAQUE DUE DILIGENCE IMOBILIÁRIA ── -->
-<section class="dd-band" aria-label="Due diligence imobiliária">
-  <a href="/due-diligence-imobiliaria/" class="clientes-band-card fade-up" data-umami-event="clique_due_diligence">
-    <div>
-      <div class="clientes-band-label">Due diligence imobiliária</div>
-      <h2 class="clientes-band-title">Vai comprar ou alugar um imóvel? <em>Conheça o imóvel e quem vende antes de pagar.</em></h2>
-      <p class="clientes-band-sub">Matrícula, débitos do imóvel e certidões de quem vende, com parecer escrito. Para empresas e pessoas físicas.</p>
-    </div>
-    <span class="btn-primary">Entenda como funciona <span aria-hidden="true">→</span></span>
-  </a>
-</section>
 
 <!-- ── DIFERENCIAIS ── -->
 <section id="diferenciais" aria-label="Diferenciais do escritório">
